@@ -1,0 +1,23 @@
+# Dépendances et fichiers générés
+node_modules/
+dist/
+.angular/
+target/
+build/
+*.rar
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+
+# Système
+.DS_Store
+Thumbs.db
