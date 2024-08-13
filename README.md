@@ -1,6 +1,6 @@
-# Projet de stage — DispoApp
+# Projet de stage - DispoApp
 
-Application web de gestion des indisponibilités réalisée dans le cadre d’un projet de stage.
+Application web de gestion des congés réalisée dans le cadre d’un projet de stage.
 
 - Front : Angular, version compilée
 - Backend : Spring Boot
